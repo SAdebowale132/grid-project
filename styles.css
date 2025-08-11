@@ -9,8 +9,7 @@
 
 
 body {
-    background-color: rgb(42, 163, 165);
-    margin: 10% auto;
+    background-color: rgb(18, 189, 138);
     font-family: "Inter", sans-serif;
 
 
@@ -72,15 +71,15 @@ nav {
 
 
 .container {
-    margin: 5% auto;
-    width: 70%;
+    /* margin: 5% auto; */
+    width: 100%;
     background-color: white;
     padding: 3%;
 }
 
 .first {
     background-image: url(image-web-3-mobile.jpg);
-    height: 35vh;
+    height: 40vh;
     object-fit: contain;
     background-size: cover;
 }
@@ -149,29 +148,29 @@ hr {
 
 #image {
     background-image: url(image-retro-pcs.jpg) ;
-    height: 15vh;
+    height: 20vh;
     background-repeat: no-repeat;
     object-fit: contain;
     background-size: cover;
-    width: 42%;
+    width: 27%;
 }
 
 #image2 {
     background-image: url(image-top-laptops.jpg);
-    height: 15vh;
+    height: 20vh;
     background-repeat: no-repeat;
     object-fit: contain;
     background-size: cover;
-    width: 33%;
+    width: 25%;
 }
 
 #image3 {
     background-image:url(image-gaming-growth.jpg) ;
-    height: 15vh;
+    height: 20vh;
     background-repeat: no-repeat;
     object-fit: contain;
     background-size: cover;
-    width: 38%;
+    width: 25%;
 }
 
 #part {
@@ -229,6 +228,7 @@ hr {
 @media (min-width: 769px) {
     .container {
         width: 70%;
+        margin: 5% auto;
         display:grid;
         grid-template-columns:repeat(3, 1fr) ;
         gap:10px;
@@ -279,6 +279,7 @@ hr {
         object-fit: contain;
         background-size: cover;
         height: 15vh;
+        width: 35%;
     }
 
     
